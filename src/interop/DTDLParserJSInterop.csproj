@@ -6,6 +6,7 @@
     <WasmMainJSPath>modelParser.js</WasmMainJSPath>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <RunAOTCompilation>true</RunAOTCompilation>
+    <SelfContained>true</SelfContained>
     <PublishTrimmed>true</PublishTrimmed>
     <InvariantGlobalization>true</InvariantGlobalization>
     <EmccInitialHeapSize>16mb</EmccInitialHeapSize>
