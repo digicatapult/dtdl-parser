@@ -1,6 +1,6 @@
 {
   "name": "@digicatapult/dtdl-parser",
-  "version": "1.1.124",
+  "version": "1.1.125",
   "description": "JS tool to parse DTDL defined Ontologies",
   "main": "build/index.js",
   "type": "module",
@@ -49,7 +49,7 @@
     "@eslint/js": "^10.0.1",
     "@swc-node/register": "^1.12.1",
     "@swc/cli": "^0.8.2",
-    "@swc/core": "^1.16.30",
+    "@swc/core": "^1.16.31",
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.12",
@@ -65,7 +65,7 @@
     "prettier": "^3.10.3",
     "prettier-plugin-organize-imports": "^4.3.0",
     "rimraf": "^6.1.5",
-    "tsc-native": "npm:typescript@^7.0.2",
+    "tsc-native": "npm:typescript@^7.1.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "engines": {
